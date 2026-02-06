@@ -193,7 +193,6 @@ button {
   margin: 64px 0;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  grid-template-rows: 1fr 1fr;
   grid-gap: 16px;
   max-width: 1120px;
 }
